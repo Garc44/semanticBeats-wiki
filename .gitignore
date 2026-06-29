@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+
+# Obsidian workspace state (keep vault content, drop local UI state)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Quartz build artifacts & deps
+quartz/node_modules/
+quartz/public/
+quartz/.quartz-cache/
+quartz/.quartz/
+quartz/private/
+quartz/prof/
+quartz/tsconfig.tsbuildinfo
