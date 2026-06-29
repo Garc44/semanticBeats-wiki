@@ -4,6 +4,21 @@ Append-only record of wiki operations.
 
 ---
 
+## 2026-06-29 — Gap-fill from user input (solo project facts)
+
+Closed input-only TODOs after clarifying with the user:
+- **1.2 Team:** Einzelprojekt, Marc Gusev als Alleinautor; Hochschule = Berliner Hochschule für Technik (BHT), SS2026. Rollen-Split-Tabelle entfernt.
+- **1.3 Links:** App-Repo <https://github.com/Garc44/semanticBeats> + Wiki-Repo <https://github.com/Garc44/semanticBeats-wiki> eingetragen; Live-Demo = keine (nur lokal).
+- **2.6 Deployment:** Hosting-TODO ersetzt → kein öffentliches Deployment, App nur lokal (Ollama).
+- **1.1:** Folien-TODO entfernt — keine Präsentationsfolien erstellt.
+- **4.2 Meetingprotokolle:** kein Team → keine Protokolle; auf Quellen/Meilensteine verwiesen.
+- **4.3 Playtests:** keine strukturierten Usertests; Erkenntnisse als beobachtungsgetrieben relabelt, Test-Vorlage entfernt. FAQ-Playtest-TODO entfernt.
+- **3.5 Lizenzen:** eigene Projektlizenz noch offen → als „all rights reserved" (default, kein LICENSE) dokumentiert + Empfehlung. Dependency-Lizenz-Verifikationen bleiben offen (Repo-Zugriff vom User geparkt).
+
+Weiterhin offen (Repo-Verifikation, vom User vorerst zurückgestellt): 2.2 package.json-Skripte, 2.3 src/-Struktur, 2.7 Known Issues, 3.5 Dependency-Lizenztexte.
+
+---
+
 ## 2026-06-27 — Final report compiled
 
 Created `wiki/reports/abschlussbericht-final.md`: comprehensive ~10-page final report for Prof. S. v. Klinski, merging milestones M1/M2/M3 into the 5 mandated sections (Arbeiten, Ergebnisse, Probleme, Reflexion, Lessons Learned). Academic German, screenshot placeholders for dashboard + onboarding. Author: Marc Gusev.
